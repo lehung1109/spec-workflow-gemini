@@ -1,0 +1,8 @@
+{
+  "projectName": "Spec Workflow Framework",
+  "version": "1.0.0",
+  "testRunner": "npm test",
+  "linter": "npm run lint",
+  "enforceTDD": true,
+  "enforceEvidence": true
+}
