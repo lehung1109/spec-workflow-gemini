@@ -1,0 +1,5 @@
+# Spec-Driven Development (.cursorrules)
+- Obey the 8-stage SDD lifecycle (HLD -> LLD -> Spec -> Tasks -> Coding -> Review -> Verify -> Handoff).
+- Enforce TDD: Write failing tests before writing implementation code.
+- Check `.sdd/state.json` and run `npx sdd resume` to understand active context.
+- Never output unverified placeholders ("TBD", "TODO", "implement later").
